@@ -44,6 +44,42 @@ const products = [
         images: ['https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&q=80&w=1000'],
         stock: 3,
         isFeatured: true
+    },
+    {
+        name: 'Celestial Diamond Necklace',
+        description: 'Platinum necklace featuring a stunning 5ct solitaire diamond.',
+        price: 45000,
+        category: 'Jewelry',
+        images: ['https://images.unsplash.com/photo-1599643478518-17488fbbcd75?auto=format&fit=crop&q=80&w=1000'],
+        stock: 2,
+        isFeatured: true
+    },
+    {
+        name: 'Vantage Aviator Sunglasses',
+        description: 'Titanium frames with polarized lenses for the ultimate sun protection.',
+        price: 450,
+        category: 'Accessories',
+        images: ['https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&q=80&w=1000'],
+        stock: 20,
+        isFeatured: false
+    },
+    {
+        name: 'Heritage Wool Trench Coat',
+        description: 'Classic double-breasted trench coat made from the finest British wool.',
+        price: 1800,
+        category: 'Apparel',
+        images: ['https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&q=80&w=1000'],
+        stock: 10,
+        isFeatured: false
+    },
+    {
+        name: 'Azure Crystal Vase',
+        description: 'Hand-blown Bohemian crystal vase with a mesmerizing blue gradient.',
+        price: 1200,
+        category: 'Home',
+        images: ['https://images.unsplash.com/photo-1581783342308-f792ca11df53?auto=format&fit=crop&q=80&w=1000'],
+        stock: 6,
+        isFeatured: true
     }
 ];
 

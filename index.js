@@ -1,5 +1,6 @@
 const config = require('./config/env');
-require('./config/redis');
+const redis = require('./config/redis');
+
 
 require('dotenv').config();
 const express = require('express');
@@ -14,6 +15,25 @@ const authRoutes = require('./routes/authRoutes');
 // Middleware
 app.use(cors());
 app.use(express.json());
+
+app.get('/health', async (req, res) => {
+  try {
+    await redis.set('health', 'ok', 'EX', 60);
+    const value = await redis.get('health');
+
+    res.json({
+      redis: value,
+      status: 'healthy'
+    });
+  } catch (err) {
+    res.status(500).json({
+      redis: 'down',
+      error: err.message
+    });
+  }
+});
+
+
 
 // Routes
 app.use('/api/products', productRoutes);
