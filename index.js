@@ -1,3 +1,6 @@
+const config = require('./config/env');
+require('./config/redis');
+
 require('dotenv').config();
 const express = require('express');
 const mongoose = require('mongoose');
